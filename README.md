@@ -62,3 +62,7 @@ npm run dev
 ## License
 
 [Apache License 2.0](LICENSE)
+
+## Offline reference mode
+
+When no Firebase project is configured (no `.env`) and the browser has no on-device model, the tutor answers a small set of core ASHA/ANM protocol questions from a built-in reference instead of failing. Every answer is marked `[Offline reference]` and the header badge shows `Offline reference mode (built-in answers)`. With a Firebase project configured, the real Firebase AI Logic hybrid inference path is used and the badge shows which path is live.
